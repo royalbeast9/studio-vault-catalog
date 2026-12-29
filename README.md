@@ -3,11 +3,12 @@
 Free over-the-air Watch Face Push catalog synced by the **Apex Studio Vault** Android phone app.
 
 - **Catalog JSON**: `catalog.json`
-- **Watch faces published**: **19** (signed APKs only — no source code or keystores)
-- **Last updated**: `2026-12-29T11:42:13Z`
+- **Watch faces published**: **20** (signed APKs only — no source code or keystores)
+- **Last updated**: `2026-12-29T13:59:21Z`
 
 | Watch Face | Version | WFF | Collection | Size |
 | --- | --- | --- | --- | --- |
+| Imperial Dragon Automaton | v1.0.0 | v2 | IMPERIAL DRAGON | 1311 KB |
 | GT Cockpit Giallo | v1.0.0 | v2 | GT COCKPIT | 899 KB |
 | GT Cockpit Rosso | v1.0.0 | v2 | GT COCKPIT | 899 KB |
 | GT Cockpit Night Cyan | v1.0.0 | v2 | GT COCKPIT | 903 KB |
