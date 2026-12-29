@@ -3,11 +3,15 @@
 Free over-the-air Watch Face Push catalog synced by the **Apex Studio Vault** Android phone app.
 
 - **Catalog JSON**: `catalog.json`
-- **Watch faces published**: **15** (signed APKs only — no source code or keystores)
-- **Last updated**: `2026-12-29T10:54:03Z`
+- **Watch faces published**: **19** (signed APKs only — no source code or keystores)
+- **Last updated**: `2026-12-29T11:42:13Z`
 
 | Watch Face | Version | WFF | Collection | Size |
 | --- | --- | --- | --- | --- |
+| GT Cockpit Giallo | v1.0.0 | v2 | GT COCKPIT | 899 KB |
+| GT Cockpit Rosso | v1.0.0 | v2 | GT COCKPIT | 899 KB |
+| GT Cockpit Night Cyan | v1.0.0 | v2 | GT COCKPIT | 903 KB |
+| GT Cockpit Racing Green | v1.0.0 | v2 | GT COCKPIT | 911 KB |
 | Emerald Viper Automaton | v1.0.0 | v2 | EMERALD VIPER | 1058 KB |
 | Apex Giallo Carbon | v1.3.0 | v2 | APEX CARBON | 1716 KB |
 | Apex Rosso Corsa | v1.3.0 | v2 | APEX CARBON | 1716 KB |
