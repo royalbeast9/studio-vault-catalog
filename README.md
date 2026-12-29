@@ -4,15 +4,15 @@ Free over-the-air Watch Face Push catalog synced by the **Apex Studio Vault** An
 
 - **Catalog JSON**: `catalog.json`
 - **Watch faces published**: **20** (signed APKs only — no source code or keystores)
-- **Last updated**: `2026-12-29T13:59:21Z`
+- **Last updated**: `2026-12-29T14:23:13Z`
 
 | Watch Face | Version | WFF | Collection | Size |
 | --- | --- | --- | --- | --- |
-| Imperial Dragon Automaton | v1.0.0 | v2 | IMPERIAL DRAGON | 1311 KB |
-| GT Cockpit Giallo | v1.0.0 | v2 | GT COCKPIT | 899 KB |
-| GT Cockpit Rosso | v1.0.0 | v2 | GT COCKPIT | 899 KB |
-| GT Cockpit Night Cyan | v1.0.0 | v2 | GT COCKPIT | 903 KB |
-| GT Cockpit Racing Green | v1.0.0 | v2 | GT COCKPIT | 911 KB |
+| GT Cockpit Giallo | v1.0.1 | v2 | GT COCKPIT | 899 KB |
+| GT Cockpit Rosso | v1.0.1 | v2 | GT COCKPIT | 899 KB |
+| GT Cockpit Night Cyan | v1.0.1 | v2 | GT COCKPIT | 903 KB |
+| GT Cockpit Racing Green | v1.0.1 | v2 | GT COCKPIT | 911 KB |
+| Imperial Dragon Automaton | v1.0.1 | v2 | IMPERIAL DRAGON | 1311 KB |
 | Emerald Viper Automaton | v1.0.0 | v2 | EMERALD VIPER | 1058 KB |
 | Apex Giallo Carbon | v1.3.0 | v2 | APEX CARBON | 1716 KB |
 | Apex Rosso Corsa | v1.3.0 | v2 | APEX CARBON | 1716 KB |
