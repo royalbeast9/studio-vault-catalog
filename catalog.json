@@ -1,5 +1,29 @@
 [
   {
+    "id": "verde_corsa",
+    "collection": "APEX CHRONO",
+    "category": "classic",
+    "configKey": "classic",
+    "wffVersion": 2,
+    "label": "Verde Corsa Glassbox",
+    "subtitle": "Emerald Sunburst \u00b7 Curved Glassbox Chrono",
+    "highlights": "Blender 3D Faceted Rhodium \u00b7 4 Glassbox Themes \u00b7 3 Live Registers \u00b7 2 Complications \u00b7 OLED AOD",
+    "version": "1.0.0",
+    "batteryRating": "Balanced",
+    "packageName": "com.darkknight.ultra.watchfacepush.verde_corsa",
+    "apkFile": "verde_corsa.apk",
+    "previewFile": "prev_verde_corsa.webp",
+    "sizeBytes": 1882338,
+    "accentHex": "#04A78B",
+    "defaultColors": "#04A78B #014D40 #F2F7F6",
+    "isDefault": false,
+    "validationToken": "r0cKYz5RlrUcnA2ejAIut6CMi5YL49z2G/dRmKR6d4Y=:MS4wLjA=",
+    "sha256": "b4e5feb36871db607f5a58896674248b3f8c22c36ac3d839a52a894fa38805e1",
+    "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/verde_corsa.apk",
+    "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_verde_corsa.webp",
+    "updatedAt": "2027-01-02T13:29:35Z"
+  },
+  {
     "id": "gt_cockpit_giallo",
     "collection": "GT COCKPIT",
     "category": "cockpit",
@@ -21,7 +45,7 @@
     "sha256": "c7643e46abcea8d7c442c60b3669c3eefcda8ae57ba4a446732220f4203fb446",
     "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/gt_cockpit_giallo.apk",
     "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_gt_cockpit_giallo.webp",
-    "updatedAt": "2026-12-29T14:23:41Z"
+    "updatedAt": "2027-01-02T13:29:35Z"
   },
   {
     "id": "gt_cockpit_rosso",
@@ -45,7 +69,7 @@
     "sha256": "80afe5bf1c403020f4b77e651b7b13e0402d9187ea076b4975098b4cadf4a0a4",
     "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/gt_cockpit_rosso.apk",
     "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_gt_cockpit_rosso.webp",
-    "updatedAt": "2026-12-29T14:23:41Z"
+    "updatedAt": "2027-01-02T13:29:35Z"
   },
   {
     "id": "gt_cockpit_cyber",
@@ -69,7 +93,7 @@
     "sha256": "5ae878ccc03d0fc56530b13879fea28457cce2484bf3daeee40d2d49b84d5cff",
     "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/gt_cockpit_cyber.apk",
     "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_gt_cockpit_cyber.webp",
-    "updatedAt": "2026-12-29T14:23:41Z"
+    "updatedAt": "2027-01-02T13:29:35Z"
   },
   {
     "id": "gt_cockpit_emerald",
@@ -93,7 +117,7 @@
     "sha256": "d2e5061e17d6b5d299173e56c2363868c3c7b4835a68bf275119dc88ded16fa2",
     "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/gt_cockpit_emerald.apk",
     "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_gt_cockpit_emerald.webp",
-    "updatedAt": "2026-12-29T14:23:41Z"
+    "updatedAt": "2027-01-02T13:29:35Z"
   },
   {
     "id": "imperial_dragon",
@@ -117,7 +141,7 @@
     "sha256": "dd0b7e0df495a230c5d78eb1fa1eefeaff22b25646f45d786cc2b831eb5a56a8",
     "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/imperial_dragon.apk",
     "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_imperial_dragon.webp",
-    "updatedAt": "2026-12-29T14:23:41Z"
+    "updatedAt": "2027-01-02T13:29:35Z"
   },
   {
     "id": "emerald_viper",
@@ -141,7 +165,7 @@
     "sha256": "57833e102467dfb12b99cfe5bc618215e290193a2a92a4d1d9744fb3021737b0",
     "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/emerald_viper.apk",
     "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_emerald_viper.webp",
-    "updatedAt": "2026-12-29T14:23:41Z"
+    "updatedAt": "2027-01-02T13:29:35Z"
   },
   {
     "id": "apex_giallo",
@@ -165,7 +189,7 @@
     "sha256": "7a73bc955cb7a2d124e24c064e5628dec8bf3be335928fdc4b3adbd695b96dbb",
     "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/apex_giallo.apk",
     "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_apex_giallo.webp",
-    "updatedAt": "2026-12-29T14:23:41Z"
+    "updatedAt": "2027-01-02T13:29:35Z"
   },
   {
     "id": "apex_rosso",
@@ -189,7 +213,7 @@
     "sha256": "17997a2fe8961d8288b06a683016138776eee17ce0f24d270dd920a852492117",
     "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/apex_rosso.apk",
     "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_apex_rosso.webp",
-    "updatedAt": "2026-12-29T14:23:41Z"
+    "updatedAt": "2027-01-02T13:29:35Z"
   },
   {
     "id": "apex_papaya",
@@ -213,7 +237,7 @@
     "sha256": "08a0400ea8dc2977d10772a67223be47ebe1ea3ccb34458089e9232cce71140c",
     "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/apex_papaya.apk",
     "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_apex_papaya.webp",
-    "updatedAt": "2026-12-29T14:23:41Z"
+    "updatedAt": "2027-01-02T13:29:35Z"
   },
   {
     "id": "apex_teal",
@@ -237,7 +261,7 @@
     "sha256": "3bb2f3f54e62334c2d10872625de8bd8973652a6a9244621f35a90952c1b3f67",
     "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/apex_teal.apk",
     "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_apex_teal.webp",
-    "updatedAt": "2026-12-29T14:23:41Z"
+    "updatedAt": "2027-01-02T13:29:35Z"
   },
   {
     "id": "apex_monaco",
@@ -261,7 +285,7 @@
     "sha256": "d76a1654ea3d90aa5c64b64cfd48334d9e099d2059dbed4611347d2586580748",
     "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/apex_monaco.apk",
     "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_apex_monaco.webp",
-    "updatedAt": "2026-12-29T14:23:41Z"
+    "updatedAt": "2027-01-02T13:29:35Z"
   },
   {
     "id": "apex_night",
@@ -285,7 +309,7 @@
     "sha256": "160c9941eee6e3ff41a3dae126255e371f8699c06e199f62e8a095d70e6a27cf",
     "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/apex_night.apk",
     "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_apex_night.webp",
-    "updatedAt": "2026-12-29T14:23:41Z"
+    "updatedAt": "2027-01-02T13:29:35Z"
   },
   {
     "id": "batman_crimson",
@@ -309,7 +333,7 @@
     "sha256": "3cbac29d76d1164e3d4b8260326b0964229a9406ba654d417029e81af1e8f540",
     "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/batman_crimson.apk",
     "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_batman_crimson.webp",
-    "updatedAt": "2026-12-29T14:23:41Z"
+    "updatedAt": "2027-01-02T13:29:35Z"
   },
   {
     "id": "dk_amber",
@@ -333,7 +357,7 @@
     "sha256": "3779f4627239fb8a43d3f9751aa31d49793519b4db9bff4db81c84e9f5e371d2",
     "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/dk_amber.apk",
     "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_dk_amber.webp",
-    "updatedAt": "2026-12-29T14:23:41Z"
+    "updatedAt": "2027-01-02T13:29:35Z"
   },
   {
     "id": "dk_bronze",
@@ -357,7 +381,7 @@
     "sha256": "109b7f37771b07c163a599475583c779f40690e8db6af003fa211c364ce2b61c",
     "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/dk_bronze.apk",
     "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_dk_bronze.webp",
-    "updatedAt": "2026-12-29T14:23:41Z"
+    "updatedAt": "2027-01-02T13:29:35Z"
   },
   {
     "id": "wayne_cyan",
@@ -381,7 +405,7 @@
     "sha256": "15954f5e18fa40a8f699ab72af2efbe94b79ab86f7f68c86bfb5a4ca713ba6fe",
     "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/wayne_cyan.apk",
     "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_wayne_cyan.webp",
-    "updatedAt": "2026-12-29T14:23:41Z"
+    "updatedAt": "2027-01-02T13:29:35Z"
   },
   {
     "id": "dk_emerald",
@@ -405,7 +429,7 @@
     "sha256": "28427b9f91b4eb52371491f5a65bb406845590a89a97121d0c323100e67ae8f5",
     "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/dk_emerald.apk",
     "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_dk_emerald.webp",
-    "updatedAt": "2026-12-29T14:23:41Z"
+    "updatedAt": "2027-01-02T13:29:35Z"
   },
   {
     "id": "night_ops",
@@ -429,7 +453,7 @@
     "sha256": "5558a05f51f34b0fd6f4ea28d8d0154eb4873e4d93e77f2303f15a3a7a33dae1",
     "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/night_ops.apk",
     "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_night_ops.webp",
-    "updatedAt": "2026-12-29T14:23:41Z"
+    "updatedAt": "2027-01-02T13:29:35Z"
   },
   {
     "id": "apex_live",
@@ -453,7 +477,7 @@
     "sha256": "0369c31e136103c3dac83beb607bea594527f7ab67c12d9f6a496e84286249f6",
     "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/apex_live.apk",
     "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_apex_live.webp",
-    "updatedAt": "2026-12-29T14:23:41Z"
+    "updatedAt": "2027-01-02T13:29:35Z"
   },
   {
     "id": "dk_live",
@@ -477,6 +501,6 @@
     "sha256": "21f032cdb6ecef945d20f790fe2be7a591db941a5190c4ff030e315131b625dd",
     "apkUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/watchfaces/dk_live.apk",
     "previewUrl": "https://raw.githubusercontent.com/royalbeast9/studio-vault-catalog/main/previews/prev_dk_live.webp",
-    "updatedAt": "2026-12-29T14:23:41Z"
+    "updatedAt": "2027-01-02T13:29:35Z"
   }
 ]
